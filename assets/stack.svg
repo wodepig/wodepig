@@ -68,13 +68,13 @@
 <rect class="panel" x="0" y="0" width="680" height="394" rx="30"/>
 <text class="title" x="32" y="52">常用技术栈</text>
   <text class="ln" x="32" y="82">TypeScript</text>
-  <text class="lp" x="648" y="82">45.4%</text>
+  <text class="lp" x="648" y="82">45.3%</text>
   <rect class="track" x="32" y="94" width="616" height="14" rx="7"/>
   <rect class="fill" x="32" y="94" width="616.0" height="14" rx="7" fill="#3178C6"/>
   <text class="ln" x="32" y="130">Vue</text>
-  <text class="lp" x="648" y="130">44.8%</text>
+  <text class="lp" x="648" y="130">44.7%</text>
   <rect class="track" x="32" y="142" width="616" height="14" rx="7"/>
-  <rect class="fill" x="32" y="142" width="607.1" height="14" rx="7" fill="#41B883"/>
+  <rect class="fill" x="32" y="142" width="607.0" height="14" rx="7" fill="#41B883"/>
   <text class="ln" x="32" y="178">HTML</text>
   <text class="lp" x="648" y="178">2.9%</text>
   <rect class="track" x="32" y="190" width="616" height="14" rx="7"/>
@@ -83,12 +83,12 @@
   <text class="lp" x="648" y="226">2.7%</text>
   <rect class="track" x="32" y="238" width="616" height="14" rx="7"/>
   <rect class="fill" x="32" y="238" width="36.7" height="14" rx="7" fill="#3572A5"/>
-  <text class="ln" x="32" y="274">CSS</text>
+  <text class="ln" x="32" y="274">JavaScript</text>
   <text class="lp" x="648" y="274">2.0%</text>
   <rect class="track" x="32" y="286" width="616" height="14" rx="7"/>
-  <rect class="fill" x="32" y="286" width="26.9" height="14" rx="7" fill="#663399"/>
-  <text class="ln" x="32" y="322">JavaScript</text>
+  <rect class="fill" x="32" y="286" width="27.5" height="14" rx="7" fill="#F1E05A"/>
+  <text class="ln" x="32" y="322">CSS</text>
   <text class="lp" x="648" y="322">2.0%</text>
   <rect class="track" x="32" y="334" width="616" height="14" rx="7"/>
-  <rect class="fill" x="32" y="334" width="26.9" height="14" rx="7" fill="#F1E05A"/>
+  <rect class="fill" x="32" y="334" width="26.9" height="14" rx="7" fill="#663399"/>
 </svg>
