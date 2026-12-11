@@ -68,27 +68,27 @@
 <rect class="panel" x="0" y="0" width="680" height="394" rx="30"/>
 <text class="title" x="32" y="52">常用技术栈</text>
   <text class="ln" x="32" y="82">TypeScript</text>
-  <text class="lp" x="648" y="82">45.1%</text>
+  <text class="lp" x="648" y="82">45.0%</text>
   <rect class="track" x="32" y="94" width="616" height="14" rx="7"/>
   <rect class="fill" x="32" y="94" width="616.0" height="14" rx="7" fill="#3178C6"/>
   <text class="ln" x="32" y="130">Vue</text>
-  <text class="lp" x="648" y="130">44.3%</text>
+  <text class="lp" x="648" y="130">44.4%</text>
   <rect class="track" x="32" y="142" width="616" height="14" rx="7"/>
-  <rect class="fill" x="32" y="142" width="604.9" height="14" rx="7" fill="#41B883"/>
+  <rect class="fill" x="32" y="142" width="608.7" height="14" rx="7" fill="#41B883"/>
   <text class="ln" x="32" y="178">HTML</text>
   <text class="lp" x="648" y="178">2.8%</text>
   <rect class="track" x="32" y="190" width="616" height="14" rx="7"/>
-  <rect class="fill" x="32" y="190" width="38.7" height="14" rx="7" fill="#E34C26"/>
-  <text class="ln" x="32" y="226">Python</text>
-  <text class="lp" x="648" y="226">2.6%</text>
+  <rect class="fill" x="32" y="190" width="38.5" height="14" rx="7" fill="#E34C26"/>
+  <text class="ln" x="32" y="226">CSS</text>
+  <text class="lp" x="648" y="226">2.7%</text>
   <rect class="track" x="32" y="238" width="616" height="14" rx="7"/>
-  <rect class="fill" x="32" y="238" width="35.8" height="14" rx="7" fill="#3572A5"/>
-  <text class="ln" x="32" y="274">CSS</text>
+  <rect class="fill" x="32" y="238" width="37.1" height="14" rx="7" fill="#663399"/>
+  <text class="ln" x="32" y="274">Python</text>
   <text class="lp" x="648" y="274">2.6%</text>
   <rect class="track" x="32" y="286" width="616" height="14" rx="7"/>
-  <rect class="fill" x="32" y="286" width="35.6" height="14" rx="7" fill="#663399"/>
+  <rect class="fill" x="32" y="286" width="35.7" height="14" rx="7" fill="#3572A5"/>
   <text class="ln" x="32" y="322">JavaScript</text>
-  <text class="lp" x="648" y="322">2.1%</text>
+  <text class="lp" x="648" y="322">2.0%</text>
   <rect class="track" x="32" y="334" width="616" height="14" rx="7"/>
-  <rect class="fill" x="32" y="334" width="28.2" height="14" rx="7" fill="#F1E05A"/>
+  <rect class="fill" x="32" y="334" width="28.1" height="14" rx="7" fill="#F1E05A"/>
 </svg>
