@@ -28,7 +28,7 @@
 
 <!-- STATS:START -->
 <div style="display:inline-block;min-width:112px;padding:16px 20px;margin:7px;border-radius:22px;background:rgba(140,150,170,0.14);box-shadow:7px 7px 15px rgba(20,30,50,0.10),-7px -7px 15px rgba(255,255,255,0.28);">
-  <div style="font-size:26px;font-weight:800;line-height:1.2;">38</div>
+  <div style="font-size:26px;font-weight:800;line-height:1.2;">39</div>
   <div style="margin-top:6px;font-size:11.5px;opacity:0.6;letter-spacing:2px;">开源仓库</div>
 </div>
 <div style="display:inline-block;min-width:112px;padding:16px 20px;margin:7px;border-radius:22px;background:rgba(140,150,170,0.14);box-shadow:7px 7px 15px rgba(20,30,50,0.10),-7px -7px 15px rgba(255,255,255,0.28);">
@@ -66,16 +66,16 @@
 <!-- RECENT:START -->
 | 项目 | 语言 | 更新日期 |
 | --- | --- | --- |
+| [nuxt-admin-start](https://github.com/xxdlovo/nuxt-admin-start) | Vue | 2026-12-25 |
 | [xxdl-nuxt-admin](https://github.com/xxdlovo/xxdl-nuxt-admin) | TypeScript | 2026-12-25 |
 | [xxdl-tools](https://github.com/wodepig/xxdl-tools) | Vue | 2026-12-19 |
 | [xxdl-webext](https://github.com/wodepig/xxdl-webext) | Vue | 2026-12-11 |
-| [file-update-nuxt](https://github.com/xxdlovo/file-update-nuxt) | Vue | 2026-10-22 |
 <!-- RECENT:END -->
 
 <div align="center">
 
 <!-- UPDATED:START -->
-<sub>更新于 2026-12-25 12:50（北京时间）</sub>
+<sub>更新于 2026-12-25 21:08（北京时间）</sub>
 <!-- UPDATED:END -->
 
 </div>
