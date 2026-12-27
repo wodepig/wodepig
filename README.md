@@ -66,16 +66,16 @@
 <!-- RECENT:START -->
 | 项目 | 语言 | 更新日期 |
 | --- | --- | --- |
+| [xxdl-nuxt-admin](https://github.com/xxdlovo/xxdl-nuxt-admin) | TypeScript | 2026-12-27 |
 | [xxdl-tools](https://github.com/wodepig/xxdl-tools) | Vue | 2026-12-26 |
 | [nuxt-admin-start](https://github.com/xxdlovo/nuxt-admin-start) | Vue | 2026-12-25 |
-| [xxdl-nuxt-admin](https://github.com/xxdlovo/xxdl-nuxt-admin) | TypeScript | 2026-12-25 |
 | [xxdl-webext](https://github.com/wodepig/xxdl-webext) | Vue | 2026-12-11 |
 <!-- RECENT:END -->
 
 <div align="center">
 
 <!-- UPDATED:START -->
-<sub>更新于 2026-12-27 12:34（北京时间）</sub>
+<sub>更新于 2026-12-27 20:44（北京时间）</sub>
 <!-- UPDATED:END -->
 
 </div>
